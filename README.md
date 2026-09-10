@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Blurzz</h1>
 <h3 align="center">A passionate developer from The Netherlands</h3>
 
-- 🔭 I’m currently working on **A fan website and the downloader**
+- 🔭 I’m currently working on **on the downloader**
 
 - 🌱 I’m currently learning **C++, LUA and Swift**
 
