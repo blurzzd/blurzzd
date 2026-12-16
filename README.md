@@ -6,7 +6,13 @@
 📍 **The Netherlands **
 
 ---
+### 🎂 A Little Digital Birthday Surprise
 
+[![GitHub 3rd Birthday — Open the Cake](https://img.shields.io/badge/🎂_GitHub_3rd_Birthday-Open_the_ASCII_Cake-39d353?style=for-the-badge&labelColor=0d1117)](https://github-3rd-birthday.petilazurit19.workers.dev)
+
+> *Three years. Countless commits. Infinite possibilities.*  
+> ✨ **[Light the candles, make a wish & blow them out →](https://github-3rd-birthday.petilazurit19.workers.dev)**
+---
 ### 📊 GitHub Statistics (2026)
 
 ![blurzzd GitHub Overview](https://ghstats.petilazurit19.workers.dev/api/svg/overview.svg?theme=dark&year=2026)
